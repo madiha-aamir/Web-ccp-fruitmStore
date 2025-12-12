@@ -1,0 +1,127 @@
+/* src/pages/Checkout.css - Cleaned and Fixed Version to remove 66 errors */
+
+.checkout-container {
+    max-width: 650px; 
+    margin: 40px auto; 
+    padding: 40px; 
+    background: #ffffff; 
+    border-radius: 12px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+}
+
+.checkout-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50; 
+    font-size: 1.8rem;
+    border-bottom: 2px solid #eee; 
+    padding-bottom: 10px;
+}
+
+.total {
+    text-align: right;
+    font-weight: 700;
+    font-size: 1.5em; 
+    color: #ff6600; 
+    margin: 20px 0;
+    padding: 10px 0;
+}
+
+.checkout-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.checkout-form label {
+    font-weight: 600;
+    color: #333;
+    display: block; 
+    margin-bottom: 5px;
+}
+
+.checkout-form input, 
+.checkout-form textarea {
+    padding: 12px;
+    border-radius: 8px; 
+    border: 1px solid #ddd;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus {
+    border-color: #ff6600; 
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 102, 0, 0.1);
+}
+
+.payment-method {
+    display: flex;
+    gap: 30px;
+    padding: 15px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.payment-method label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+
+.checkout-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-primary {
+    flex: 2;
+    background-color: #2ecc71; 
+    color: white;
+    border: none;
+    padding: 14px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #27ae60;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    flex: 1;
+    background-color: #95a5a6; 
+    color: white;
+    border: none;
+    padding: 14px 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #7f8c8d;
+}
+
+.checkout-success, .checkout-empty {
+    text-align: center;
+    padding: 80px 20px;
+    background: #eafaea; 
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.checkout-success h2 {
+    color: #2ecc71; 
+    font-size: 2rem;
+}

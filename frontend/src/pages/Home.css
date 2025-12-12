@@ -1,0 +1,113 @@
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  text-align: center;
+  min-height: 100vh;
+
+  /* Full background image */
+  background-image: url('https://images.unsplash.com/photo-1621609762976-9b1c90d0bffb?auto=format&fit=crop&w=2000&q=80'); /* Orange fruit basket HD */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  color: #fff;
+}
+
+/* Dark overlay for readability */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35); /* slightly lighter overlay for warm image */
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.highlight {
+  color: #ff6600;
+}
+
+.hero-sub {
+  font-size: 1.25rem;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.hero-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hero-features li {
+  margin: 8px 0;
+  font-size: 1.1rem;
+}
+
+
+/* WHY SECTION WITH GRADIENT CARDS */
+.section-title {
+text-align: center;
+margin-top: 40px;
+font-size: 2rem;
+font-weight: 700;
+color: #111;
+}
+
+
+.why-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 25px;
+margin-top: 30px;
+padding: 0 20px;
+}
+
+
+.why-card {
+background: linear-gradient(135deg, #f8ffb0, #f1c1c1);
+padding: 25px;
+border-radius: 16px;
+text-align: center;
+transition: all 0.3s ease;
+color: #111;
+box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+.why-card:hover {
+background: linear-gradient(135deg, #f1c1c1, #f8ffb0);
+transform: translateY(-10px);
+box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+.why-card strong {
+display: block;
+font-size: 1.2rem;
+margin-bottom: 10px;
+}
+
+
+.why-card p {
+font-size: 1rem;
+line-height: 1.5;
+color: #111;
+}

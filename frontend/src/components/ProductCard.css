@@ -1,0 +1,83 @@
+/* src/components/ProductCard.css - Updated for High-Level UI/UX */
+
+.product-card {
+    background: #ffffff;
+    border-radius: 12px; /* Soft round corners */
+    overflow: hidden; /* Image corners round karne ke liye */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Subtle shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Hover transitions */
+    height: 100%; /* Ensure all cards in grid have same height */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hover Effect: Card ko thoda upar uthaana */
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* Shadow zyaada karna */
+}
+
+.product-image {
+    width: 100%;
+    height: 220px; /* Fixed height for image consistency */
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Image ko stretch kiye bina fit karna */
+    transition: transform 0.5s ease;
+}
+
+/* Image zoom in on hover */
+.product-card:hover .product-image img {
+    transform: scale(1.05); 
+}
+
+.product-details {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Details area ko baki space lena */
+}
+
+.product-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.product-description {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Description ko flex-grow dena */
+}
+
+.product-price {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #ff6600; /* Orange highlight for price */
+    margin-bottom: 15px;
+}
+
+/* Add to Cart Button Styling */
+.btn-add-to-cart {
+    width: 100%;
+    padding: 12px 0;
+    background-color: #00aa55; /* Fresh Green color */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-add-to-cart:hover {
+    background-color: #008844;
+    transform: translateY(-2px);
+}

@@ -1,0 +1,185 @@
+/* src/pages/AdminDashboard.css - Clean Admin Panel UI */
+
+.admin-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.admin-container h1 {
+    font-size: 2.2rem;
+    color: #2c3e50;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.admin-container .subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* --- Form Section --- */
+
+.btn-add-new {
+    background-color: #00aa55; /* Green */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    transition: background-color 0.3s;
+    display: block; 
+    width: 100%;
+}
+
+.btn-add-new:hover {
+    background-color: #008844;
+}
+
+.product-form {
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.product-form h2 {
+    font-size: 1.5rem;
+    color: #ff6600;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.product-form input[type="text"],
+.product-form input[type="number"],
+.product-form textarea,
+.product-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.product-form input:focus,
+.product-form textarea:focus,
+.product-form select:focus {
+    border-color: #00aa55;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 170, 85, 0.1);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-save, .btn-update {
+    background-color: #ff6600; /* Save/Update Orange */
+    color: white;
+}
+.btn-save:hover, .btn-update:hover {
+    background-color: #e65c00;
+}
+
+.btn-cancel {
+    background-color: #ccc;
+    color: #333;
+}
+.btn-cancel:hover {
+    background-color: #bbb;
+}
+
+/* --- Product Table --- */
+
+.table-title {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.product-list-table-container {
+    overflow-x: auto;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    padding: 15px;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.product-table th, .product-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.product-table th {
+    background-color: #f7f7f7;
+    color: #555;
+    font-weight: 700;
+}
+
+.product-thumb {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+.product-table td button {
+    margin-right: 10px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background-color: #2980b9; /* Blue */
+    color: white;
+}
+.btn-edit:hover {
+    background-color: #2471a3;
+}
+
+.btn-delete {
+    background-color: #e74c3c; /* Red */
+    color: white;
+}
+.btn-delete:hover {
+    background-color: #c0392b;
+}
