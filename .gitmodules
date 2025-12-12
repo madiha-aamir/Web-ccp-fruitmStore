@@ -1,3 +1,4 @@
 [submodule "Web-ccp-fruitmStore"]
 	path = Web-ccp-fruitmStore
 	url = https://github.com/Muntahajabbar12/Web-ccp-fruitmStore.git
+	branch = main
